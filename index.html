@@ -31,6 +31,7 @@
 
 		<!-- CSS -->
 		<link href="assets/css/magnific-popup-7a28c2da18.css" rel="stylesheet">
+		<link href="assets/vendor/photoswipe/photoswipe.css" rel="stylesheet">
 		<link href="assets/css/tooplate-waso-strategy-190361cffd.css"
 			rel="stylesheet">
 		<link href="assets/css/black-gold-a8de78a550.css" rel="stylesheet">
@@ -42,9 +43,274 @@
 			object-position: center;
 		}
 
+		.projects-thumb-small .projects-image.service-menu-image {
+			object-position: center 48%;
+		}
+
+		.menu-art-preview {
+			background: #f6efe4;
+			border: 1px solid rgba(187, 131, 45, 0.35);
+			border-radius: 14px;
+			margin-bottom: 20px;
+			overflow: hidden;
+		}
+
+		.menu-art-preview img {
+			display: block;
+			width: 100%;
+			height: auto;
+		}
+
+		.menu-contact-note {
+			background: #123f2d;
+			color: #fff;
+			font-size: 14px;
+			font-weight: 700;
+			padding: 12px 16px;
+			text-align: center;
+		}
+
+		.menu-contact-note a {
+			color: #edb45e;
+		}
+
+		.service-price-row .color-price:last-child {
+			min-width: 76px;
+			text-align: right;
+		}
+
+		.modal-body .row.w-100 > .col-11.color-price {
+			flex: 1 1 auto;
+			width: auto;
+		}
+
+		.modal-body .row.w-100 > .col-1.color-price {
+			flex: 0 0 auto;
+			margin-left: auto;
+			min-width: 70px;
+			text-align: right;
+			width: auto;
+		}
+
+		.services .modal-dialog {
+			max-width: min(900px, calc(100vw - 24px));
+		}
+
+		.menu-showcase {
+			background: #f5efe6;
+			color: #2b241c;
+		}
+
+		.section-heading {
+			max-width: 720px;
+			margin-bottom: 48px;
+		}
+
+		.section-heading h2 {
+			color: #7b4814;
+			font-size: clamp(38px, 5vw, 62px);
+			margin: 8px 0 12px;
+		}
+
+		.section-heading p,
+		.inspiration-gallery .col-lg-10 > p {
+			font-size: 18px;
+			margin-bottom: 0;
+		}
+
+		.section-kicker {
+			color: #b87924;
+			font-size: 13px;
+			font-weight: 700;
+			letter-spacing: 0.18em;
+			text-transform: uppercase;
+		}
+
+		.menu-cover-card {
+			background: #fffaf3;
+			border: 1px solid rgba(123, 72, 20, 0.16);
+			border-radius: 28px;
+			box-shadow: 0 24px 60px rgba(50, 32, 15, 0.14);
+			margin: 0 auto 64px;
+			max-width: 820px;
+			overflow: hidden;
+			padding: 14px;
+		}
+
+		.menu-cover-card img {
+			border-radius: 18px;
+			display: block;
+			height: auto;
+			width: 100%;
+		}
+
+		.menu-grid {
+			display: grid;
+			gap: 28px;
+			grid-template-columns: repeat(6, minmax(0, 1fr));
+			margin: 0 auto;
+			max-width: 1120px;
+		}
+
+		.menu-sheet-card {
+			background: #fffaf3;
+			border: 1px solid rgba(123, 72, 20, 0.14);
+			border-radius: 22px;
+			box-shadow: 0 14px 38px rgba(50, 32, 15, 0.11);
+			display: flex;
+			flex-direction: column;
+			margin: 0;
+			overflow: hidden;
+			padding: 12px 12px 0;
+			grid-column: span 3;
+		}
+
+		.menu-sheet-frame {
+			align-items: center;
+			aspect-ratio: 2 / 3;
+			background: #eee4d6;
+			border-radius: 14px;
+			display: flex;
+			justify-content: center;
+			overflow: hidden;
+		}
+
+		.menu-preview {
+			display: block;
+			cursor: zoom-in;
+		}
+
+		.menu-preview:focus-visible {
+			border-radius: 14px;
+			outline: 3px solid #b87924;
+			outline-offset: 3px;
+		}
+
+		.menu-sheet-frame img {
+			display: block;
+			height: 100%;
+			object-fit: contain;
+			width: 100%;
+		}
+
+		.menu-sheet-card figcaption {
+			color: #3b2b1c;
+			font-size: 20px;
+			font-weight: 700;
+			padding: 18px 8px 20px;
+			text-align: center;
+		}
+
+		.menu-sheet-card-compact {
+			grid-column: span 2;
+		}
+
+		.menu-sheet-card-compact .menu-sheet-frame {
+			aspect-ratio: 18 / 25;
+		}
+
+		.menu-sheet-card-wide {
+			grid-column: span 4;
+		}
+
+		.menu-sheet-frame-wide {
+			aspect-ratio: 3 / 2;
+		}
+
+		.inspiration-gallery {
+			background: #292929;
+		}
+
+		#section_4 .row > .col-lg-4.col-md-6.col-12 {
+			display: none;
+		}
+
+		.photo-grid {
+			display: grid;
+			gap: 18px;
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+		}
+
+		.photo-card {
+			aspect-ratio: 1;
+			background: #1f1f1f;
+			border-radius: 18px;
+			box-shadow: 0 12px 30px rgba(0, 0, 0, 0.24);
+			margin: 0;
+			overflow: hidden;
+		}
+
+		.photo-card img {
+			display: block;
+			height: 100%;
+			object-fit: cover;
+			transition: transform 0.35s ease;
+			width: 100%;
+		}
+
+		.photo-card:hover img {
+			transform: scale(1.04);
+		}
+
+		@media (max-width: 991px) {
+			.photo-grid {
+				grid-template-columns: repeat(2, minmax(0, 1fr));
+			}
+		}
+
 		@media (max-width: 767px) {
 			.projects-thumb-small .projects-image.shop-grid-image {
 				height: 240px;
+			}
+
+			.menu-showcase {
+				padding: 72px 0;
+			}
+
+			.section-heading {
+				margin-bottom: 32px;
+			}
+
+			.section-heading p,
+			.inspiration-gallery .col-lg-10 > p {
+				font-size: 16px;
+			}
+
+			.menu-cover-card {
+				border-radius: 20px;
+				margin-bottom: 40px;
+				padding: 8px;
+			}
+
+			.menu-cover-card img {
+				border-radius: 14px;
+			}
+
+			.menu-grid {
+				gap: 20px;
+				grid-template-columns: 1fr;
+			}
+
+			.menu-sheet-card-wide {
+				grid-column: auto;
+			}
+
+			.menu-sheet-card,
+			.menu-sheet-card-compact {
+				grid-column: auto;
+			}
+
+			.menu-sheet-card figcaption {
+				font-size: 18px;
+				padding: 14px 6px 16px;
+			}
+
+			.photo-grid {
+				gap: 12px;
+			}
+
+			.photo-card {
+				border-radius: 14px;
 			}
 		}
 	</style>
@@ -87,12 +353,12 @@
 
 							<li class="nav-item">
 								<a class="nav-link click-scroll inactive" href="#section_3"><small
-										class="small-title"></small> Gallery</a>
+										class="small-title"></small> Menu</a>
 							</li>
 
 							<li class="nav-item">
 								<a class="nav-link click-scroll inactive" href="#section_4"><small
-										class="small-title"></small> Services</a>
+										class="small-title"></small> Gallery</a>
 							</li>
 
 							<li class="nav-item">
@@ -266,87 +532,109 @@
 				</div>
 			</section>
 
-			<section class="projects section-padding pb-0" id="section_3">
+			<section class="menu-showcase section-padding" id="section_3">
 				<div class="container">
-					<div class="row">
-						<div class="col-lg-10 col-12 text-center mx-auto mb-5">
-							<small class="small-title">Gallery</small>
-							<h2 class="big-title font-sig">Inside Colorful Nails</h2>
-						</div>
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="projects-thumb projects-thumb-small">
-								<a>
-									<img src="assets/images/shop-image/1.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails storefront">
-								</a>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="projects-thumb projects-thumb-small">
-								<a>
-									<img src="assets/images/shop-image/6.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails pedicure chairs">
-								</a>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="projects-thumb projects-thumb-small">
-								<a>
-									<img src="assets/images/shop-image/2.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails service board">
-								</a>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="projects-thumb projects-thumb-small">
-								<a>
-									<img src="assets/images/shop-image/3.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Pedicure menu at Colorful Nails">
-								</a>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="projects-thumb projects-thumb-small">
-								<a>
-									<img src="assets/images/shop-image/7.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Permanent makeup services at Colorful Nails">
-								</a>
-							</div>
-						</div>
-						<div class="col-lg-4 col-md-6 col-12">
-							<div class="projects-thumb projects-thumb-small">
-								<a>
-									<img src="assets/images/shop-image/8.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails exterior view">
-								</a>
-							</div>
-						</div>
+					<div class="section-heading text-center mx-auto">
+						<span class="section-kicker">Menu</span>
+						<h2 class="font-sig">Explore Our Menu</h2>
+						<p>Browse our salon information and complete service menu.</p>
+					</div>
+
+					<figure class="menu-cover-card">
+						<img src="assets/images/new-menu/0.webp"
+							alt="Colorful Nails cover menu with salon hours and contact details">
+					</figure>
+
+					<div class="menu-grid" aria-label="Colorful Nails service menu">
+						<figure class="menu-sheet-card">
+							<a class="menu-preview" href="assets/images/new-menu/1.png" title="Nail Enhancements" data-pswp-width="1024" data-pswp-height="1536">
+								<div class="menu-sheet-frame">
+									<img src="assets/images/new-menu/1.webp" loading="eager"
+										alt="Nail enhancement menu">
+								</div>
+							</a>
+							<figcaption>Nail Enhancements</figcaption>
+						</figure>
+						<figure class="menu-sheet-card">
+							<a class="menu-preview" href="assets/images/new-menu/2.png" title="Manicures" data-pswp-width="1024" data-pswp-height="1536">
+								<div class="menu-sheet-frame">
+									<img src="assets/images/new-menu/2.webp" loading="eager"
+										alt="Manicure menu">
+								</div>
+							</a>
+							<figcaption>Manicures</figcaption>
+						</figure>
+						<figure class="menu-sheet-card">
+							<a class="menu-preview" href="assets/images/new-menu/3.png" title="Billionaire Herbal Pedicure" data-pswp-width="1024" data-pswp-height="1536">
+								<div class="menu-sheet-frame">
+									<img src="assets/images/new-menu/3.webp" loading="eager"
+										alt="Billionaire herbal bubble pedicure menu">
+								</div>
+							</a>
+							<figcaption>Billionaire Herbal Pedicure</figcaption>
+						</figure>
+						<figure class="menu-sheet-card">
+							<a class="menu-preview" href="assets/images/new-menu/4.png" title="Nu Skin Pedicure" data-pswp-width="1024" data-pswp-height="1536">
+								<div class="menu-sheet-frame">
+									<img src="assets/images/new-menu/4.webp" loading="eager"
+										alt="Nu Skin natural pedicure menu">
+								</div>
+							</a>
+							<figcaption>Nu Skin Pedicure</figcaption>
+						</figure>
+						<figure class="menu-sheet-card menu-sheet-card-compact">
+							<a class="menu-preview" href="assets/images/new-menu/5.png" title="Natural Pedicure Packages" data-pswp-width="1122" data-pswp-height="1402">
+								<div class="menu-sheet-frame">
+									<img src="assets/images/new-menu/5.webp" loading="eager"
+										alt="Natural pedicure packages menu">
+								</div>
+							</a>
+							<figcaption>Natural Pedicure Packages</figcaption>
+						</figure>
+						<figure class="menu-sheet-card menu-sheet-card-wide">
+							<a class="menu-preview" href="assets/images/new-menu/6.png" title="Permanent Makeup" data-pswp-width="1535" data-pswp-height="1024">
+								<div class="menu-sheet-frame menu-sheet-frame-wide">
+									<img src="assets/images/new-menu/6.webp" loading="eager"
+										alt="Permanent makeup eyebrow and lips menu">
+								</div>
+							</a>
+							<figcaption>Permanent Makeup</figcaption>
+						</figure>
 					</div>
 				</div>
 			</section>
 
-			<section class="services section-padding" id="section_4">
+			<section class="services inspiration-gallery section-padding" id="section_4">
 				<div class="container">
 					<div class="row">
 
 						<div class="col-lg-10 col-12 text-center mx-auto mb-5">
-							<small class="small-title">Services</small>
-							<h2 class="big-title font-sig">Our Services</h2>
+							<span class="section-kicker">Gallery</span>
+							<h2 class="big-title font-sig">Nail &amp; Spa Inspiration</h2>
+							<p>A visual look at manicure, nail art, waxing, and pedicure care.</p>
+						</div>
+
+						<div class="col-12">
+							<div class="photo-grid">
+								<figure class="photo-card"><img src="assets/images/other-image/other-1.jpg" loading="eager" alt="Hands relaxing in a floral soak"></figure>
+								<figure class="photo-card"><img src="assets/images/other-image/other-2.jpg" loading="eager" alt="Fresh manicure color selection"></figure>
+								<figure class="photo-card"><img src="assets/images/other-image/other-3.jpg" loading="eager" alt="Pearl manicure with flowers"></figure>
+								<figure class="photo-card"><img src="assets/images/other-image/other-4.jpg" loading="eager" alt="Natural manicure with spring flowers"></figure>
+								<figure class="photo-card"><img src="assets/images/other-image/other-5.jpg" loading="eager" alt="Relaxing spa foot treatment"></figure>
+								<figure class="photo-card"><img src="assets/images/other-image/other-6.jpg" loading="eager" alt="Pedicure soak with orchid"></figure>
+								<figure class="photo-card"><img src="assets/images/other-image/other-7.jpg" loading="eager" alt="Pastel floral nail art"></figure>
+								<figure class="photo-card"><img src="assets/images/other-image/other-8.jpg" loading="eager" alt="Eyebrow waxing service"></figure>
+							</div>
 						</div>
 
 						<div class="col-lg-4 col-md-6 col-12">
 							<div class="projects-thumb projects-thumb-small">
 								<a href="#" class="custom-btn service btn" data-bs-toggle="modal"
 									data-bs-target="#servicea">
-									<img src="assets/images/shop-image/2.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails manicure menu">
+									<img src="assets/images/new-menu/2.webp"
+										loading="lazy"
+										class="img-fluid projects-image shop-grid-image service-menu-image"
+										alt="Colorful Nails manicure services and prices">
 
 									<div class="projects-info">
 										<div class="projects-title-wrap">
@@ -365,18 +653,24 @@
 										<div class="modal-header">
 											<div class="d-block">
 												<h5 class="modal-title" id="titleservicea">Manicures</h5>
-												<div class="modal-title desc" id="titleservicea">Classic nail care
+											<div class="modal-title desc">Classic nail care
 													and gel polish services</div>
 											</div>
 											<button type="button" class="btn-close" data-bs-dismiss="modal"
 												aria-label="Close"></button>
 										</div>
 										<div class="modal-body sig-bg">
+											<div class="menu-art-preview">
+												<div class="menu-contact-note">Current salon contact: <a href="tel:+12143499436">(214) 349-9436</a> &middot; 6780 Abrams Rd #101</div>
+												<img src="assets/images/new-menu/2.webp"
+													loading="lazy"
+													alt="Full Colorful Nails manicure menu">
+											</div>
 											<!-- normal -->
 											<div>
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Manicure</div>
+																	<div class="col-11 text-left color-price">Regular Manicure</div>
 														<div class="col-1 color-price pr-0 ">$20</div>
 
 													</div>
@@ -387,7 +681,7 @@
 												</div>
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Manicure with Gel</div>
+																	<div class="col-11 text-left color-price">Manicure with Gel Color</div>
 														<div class="col-1 color-price pr-0 ">$35</div>
 
 													</div>
@@ -399,7 +693,7 @@
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
 														<div class="col-11 text-left color-price">Polish Change</div>
-														<div class="col-1 color-price pr-0 ">$12</div>
+																	<div class="col-1 color-price pr-0 ">$10</div>
 
 													</div>
 													<div class="row w-100">
@@ -413,11 +707,24 @@
 														<div class="col-1 color-price pr-0 ">$25</div>
 
 													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Gel color refresh for a glossy
-															finish.</div>
-													</div>
-												</div>
+															<div class="row w-100">
+																<div class="col-12 description">Gel color refresh for a glossy
+																	finish.</div>
+															</div>
+														</div>
+														<div class="py-2 border-bottom">
+															<div class="row w-100 service-price-row">
+																<div class="col text-left color-price">Deluxe Manicure</div>
+																<div class="col-auto color-price">$30</div>
+															</div>
+															<div class="description">Includes paraffin wax, hot rock, and hot towel.</div>
+														</div>
+														<div class="py-2">
+															<div class="row w-100 service-price-row">
+																<div class="col text-left color-price">Manicure with Gel Builder</div>
+																<div class="col-auto color-price">$45</div>
+															</div>
+														</div>
 											</div>
 										</div>
 										<div class="modal-footer">
@@ -433,9 +740,10 @@
 							<div class="projects-thumb projects-thumb-small">
 								<a href="#" class="custom-btn service btn" data-bs-toggle="modal"
 									data-bs-target="#serviceb">
-									<img src="assets/images/shop-image/2.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails acrylic and dipping powder menu">
+									<img src="assets/images/new-menu/1.webp"
+										loading="lazy"
+										class="img-fluid projects-image shop-grid-image service-menu-image"
+										alt="Colorful Nails nail enhancement services and prices">
 
 									<div class="projects-info">
 										<div class="projects-title-wrap">
@@ -455,21 +763,26 @@
 											<div class="d-block">
 												<h5 class="modal-title" id="titleserviceb">Acrylic &amp;
 													Dipping</h5>
-												<div class="modal-title desc" id="titleserviceb">Full sets, fills,
+											<div class="modal-title desc">Full sets, fills,
 													powder, and nail design</div>
 											</div>
 											<button type="button" class="btn-close" data-bs-dismiss="modal"
 												aria-label="Close"></button>
 										</div>
 										<div class="modal-body sig-bg">
+											<div class="menu-art-preview">
+												<div class="menu-contact-note">Current salon contact: <a href="tel:+12143499436">(214) 349-9436</a> &middot; 6780 Abrams Rd #101</div>
+												<img src="assets/images/new-menu/1.webp"
+													loading="lazy"
+													alt="Full Colorful Nails nail enhancement menu">
+											</div>
 											<!-- normal -->
 											<div>
 
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Acrylic Set with Gel
-															Color</div>
-														<div class="col-1 color-price pr-0 ">$50</div>
+																	<div class="col-11 text-left color-price">Acrylic Full Set</div>
+																	<div class="col-1 color-price pr-0 ">$45</div>
 
 													</div>
 													<div class="row w-100">
@@ -480,7 +793,7 @@
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
 														<div class="col-11 text-left color-price">Acrylic Fill</div>
-														<div class="col-1 color-price pr-0 ">$45</div>
+																	<div class="col-1 color-price pr-0 ">$30</div>
 
 													</div>
 													<div class="row w-100">
@@ -501,20 +814,20 @@
 												</div>
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Pink &amp; White
-															Powder</div>
-														<div class="col-1 color-price pr-0 ">$58</div>
+																	<div class="col-11 text-left color-price">Pink &amp; White Solar Full Set</div>
+																	<div class="col-1 color-price pr-0 ">$60</div>
 
 													</div>
 													<div class="row w-100">
 														<div class="col-12 description">Classic pink and white powder
 															look.</div>
 													</div>
-												</div>
+														</div>
 
-											</div>
+														<p class="description mt-3 mb-0">Also available: Gel Builder / Gel X from $55, Press-on Nails from $40, and nail art from $4 per nail.</p>
+													</div>
 
-											<!-- signaturenailspaga -->
+													<!-- signaturenailspaga -->
 
 											<!-- //signaturenailspaga -->
 
@@ -536,9 +849,10 @@
 							<div class="projects-thumb projects-thumb-small">
 								<a href="#" class="custom-btn service btn" data-bs-toggle="modal"
 									data-bs-target="#servicec">
-									<img src="assets/images/shop-image/3.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails pedicure menu">
+									<img src="assets/images/new-menu/5.webp"
+										loading="lazy"
+										class="img-fluid projects-image shop-grid-image service-menu-image"
+										alt="Colorful Nails natural pedicure packages and prices">
 
 									<div class="projects-info">
 										<div class="projects-title-wrap">
@@ -557,13 +871,18 @@
 										<div class="modal-header">
 											<div class="d-block">
 												<h5 class="modal-title" id="titleservicec">Pedicures</h5>
-												<div class="modal-title desc" id="titleservicec">Relaxing pedicure
+											<div class="modal-title desc">Relaxing pedicure
 													options with gel available</div>
 											</div>
 											<button type="button" class="btn-close" data-bs-dismiss="modal"
 												aria-label="Close"></button>
 										</div>
 										<div class="modal-body sig-bg">
+											<div class="menu-art-preview">
+												<img src="assets/images/new-menu/5.webp"
+													loading="lazy"
+													alt="Full Colorful Nails natural pedicure packages menu">
+											</div>
 											<!-- normal -->
 											<div>
 
@@ -580,36 +899,35 @@
 												</div>
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Colorful Pedicure</div>
-														<div class="col-1 color-price pr-0 ">$40</div>
+																	<div class="col-11 text-left color-price">Smoothing Pedicure</div>
+																	<div class="col-1 color-price pr-0 ">$36</div>
 
 													</div>
 													<div class="row w-100">
-														<div class="col-12 description">Warm soak, scrub, hot towel, and
-															massage.</div>
+																<div class="col-12 description">Mineral herbal bath, exfoliation,
+																	hot rock, hot towel, and massage.</div>
 													</div>
 												</div>
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Smoothing Pedicure</div>
-														<div class="col-1 color-price pr-0 ">$32</div>
+																	<div class="col-11 text-left color-price">Ice Dancer Pedicure</div>
+																	<div class="col-1 color-price pr-0 ">$50</div>
 
 													</div>
 													<div class="row w-100">
-														<div class="col-12 description">Mineral soak, exfoliation, and
-															lower-leg massage.</div>
+																<div class="col-12 description">Mineral soak, walnut scrub, Icedancer
+																	gel, warm towel, and moisturizing finish.</div>
 													</div>
 												</div>
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Ice Dancer
-															Pedicure</div>
-														<div class="col-1 color-price pr-0 ">$45</div>
+																	<div class="col-11 text-left color-price">Firewalker Pedicure</div>
+																	<div class="col-1 color-price pr-0 ">$60</div>
 
 													</div>
 													<div class="row w-100">
-														<div class="col-12 description">Hot rock, mask, hot towel,
-															massage, and moisturizing finish.</div>
+																<div class="col-12 description">Herbal soak, grapefruit exfoliation,
+																	Icedancer massage, hot towel, and heel treatment.</div>
 													</div>
 												</div>
 
@@ -637,9 +955,10 @@
 							<div class="projects-thumb projects-thumb-small">
 								<a href="#" class="custom-btn service btn" data-bs-toggle="modal"
 									data-bs-target="#serviced">
-									<img src="assets/images/shop-image/2.jpg"
+									<img src="assets/images/other-image/other-8.jpg"
+										loading="lazy"
 										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails waxing menu">
+										alt="Eyebrow waxing service">
 
 									<div class="projects-info">
 										<div class="projects-title-wrap">
@@ -658,7 +977,7 @@
 										<div class="modal-header">
 											<div class="d-block">
 												<h5 class="modal-title" id="titleserviced">Waxing</h5>
-												<div class="modal-title desc" id="titleserviced">Face, arm, and leg
+											<div class="modal-title desc">Face, arm, and leg
 													waxing services</div>
 											</div>
 											<button type="button" class="btn-close" data-bs-dismiss="modal"
@@ -681,8 +1000,8 @@
 												</div>
 												<div class="py-2 border-bottom">
 													<div class="row w-100">
-														<div class="col-11 text-left color-price">Eyebrow</div>
-														<div class="col-1 color-price pr-0 ">$12</div>
+																	<div class="col-11 text-left color-price">Eyebrow</div>
+																	<div class="col-1 color-price pr-0 ">$11</div>
 
 													</div>
 													<div class="row w-100">
@@ -708,9 +1027,14 @@
 													<div class="row w-100">
 														<div class="col-12 description">Underarm waxing service.</div>
 													</div>
-												</div>
+															</div>
+															<div class="description mt-3">
+																<strong>More waxing:</strong> Eyebrow + Lips $14; Eyebrow, Lip + Chin $20;
+																Whole / Half Legs $70 / $35; Whole / Half Arms $35 / $25.
+															</div>
+															<div class="description mt-2"><strong>Wax + Tint:</strong> Eyebrow Tint + Wax $30.</div>
 
-											</div>
+													</div>
 
 										</div>
 										<div class="modal-footer">
@@ -726,9 +1050,10 @@
 							<div class="projects-thumb projects-thumb-small">
 								<a href="#" class="custom-btn service btn" data-bs-toggle="modal"
 									data-bs-target="#servicee">
-									<img src="assets/images/shop-image/7.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Permanent makeup display at Colorful Nails">
+									<img src="assets/images/new-menu/6.webp"
+										loading="lazy"
+										class="img-fluid projects-image shop-grid-image service-menu-image"
+										alt="Colorful Nails permanent makeup services and prices">
 
 									<div class="projects-info">
 										<div class="projects-title-wrap">
@@ -747,61 +1072,30 @@
 										<div class="modal-header">
 											<div class="d-block">
 												<h5 class="modal-title" id="titleservicee">Permanent Makeup</h5>
-												<div class="modal-title desc" id="titleservicee">Brow, lip, and
-													eyeliner services</div>
+											<div class="modal-title desc">Eyebrow and lip permanent makeup</div>
 											</div>
 											<button type="button" class="btn-close" data-bs-dismiss="modal"
 												aria-label="Close"></button>
 										</div>
 										<div class="modal-body sig-bg">
-											<!-- normal -->
-											<div>
-
-												<div class="py-2 border-bottom">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Eyebrows</div>
-														<div class="col-1 color-price pr-0 ">Call</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Permanent brow service
-															consultation available.</div>
-													</div>
+											<div class="menu-art-preview">
+												<img src="assets/images/new-menu/6.webp"
+													loading="lazy"
+													alt="Full Colorful Nails permanent makeup menu">
+											</div>
+											<div class="py-2 border-bottom">
+												<div class="row w-100 service-price-row">
+													<div class="col text-left color-price">Eyebrows</div>
+													<div class="col-auto color-price">$300</div>
 												</div>
-												<div class="py-2 border-bottom">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Eyeliner</div>
-														<div class="col-1 color-price pr-0 ">Call</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Permanent eyeliner service
-															consultation available.</div>
-													</div>
+												<div class="description">Permanent eyebrow service.</div>
+											</div>
+											<div class="py-2">
+												<div class="row w-100 service-price-row">
+													<div class="col text-left color-price">Lips</div>
+													<div class="col-auto color-price">$400</div>
 												</div>
-												<div class="py-2 border-bottom">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Lips</div>
-														<div class="col-1 color-price pr-0 ">Call</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Lip color and blush consultation
-															available.</div>
-													</div>
-												</div>
-												<div class="py-2 border-bottom">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Consultation</div>
-														<div class="col-1 color-price pr-0 ">Call</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Call the salon for availability
-															and pricing.</div>
-													</div>
-												</div>
-
+												<div class="description">Permanent lip color service.</div>
 											</div>
 
 											<!-- signaturenailspaga -->
@@ -826,13 +1120,14 @@
 							<div class="projects-thumb projects-thumb-small">
 								<a href="#" class="custom-btn service btn" data-bs-toggle="modal"
 									data-bs-target="#servicef">
-									<img src="assets/images/shop-image/6.jpg"
-										class="img-fluid projects-image shop-grid-image"
-										alt="Colorful Nails salon service area">
+									<img src="assets/images/new-menu/3.webp"
+										loading="lazy"
+										class="img-fluid projects-image shop-grid-image service-menu-image"
+										alt="Colorful Nails signature herbal pedicure menu">
 
 									<div class="projects-info">
 										<div class="projects-title-wrap">
-											<h4 class="projects-title font-sig">Add-ons &amp; Toe Nails</h4>
+											<h4 class="projects-title font-sig">Signature Pedicures</h4>
 										</div>
 									</div>
 								</a>
@@ -846,62 +1141,38 @@
 									<div class="modal-content">
 										<div class="modal-header">
 											<div class="d-block">
-												<h5 class="modal-title" id="titleservicef">Add-ons &amp; Toe
-													Nails</h5>
-												<div class="modal-title desc" id="titleservicef">Extra services
-													available with your appointment</div>
+												<h5 class="modal-title" id="titleservicef">Signature Pedicures</h5>
+											<div class="modal-title desc">Herbal bubble and Nu Skin pedicure experiences</div>
 											</div>
 											<button type="button" class="btn-close" data-bs-dismiss="modal"
 												aria-label="Close"></button>
 										</div>
 										<div class="modal-body sig-bg">
-											<!-- normal -->
-											<div>
-
-												<div class="py-2 border-bottom">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Nail Design</div>
-														<div class="col-1 color-price pr-0 ">$4+</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Custom detail work for your
-															set.</div>
-													</div>
+											<div class="menu-art-preview">
+												<div class="menu-contact-note">Current salon contact: <a href="tel:+12143499436">(214) 349-9436</a> &middot; 6780 Abrams Rd #101</div>
+												<img src="assets/images/new-menu/3.webp"
+													loading="lazy"
+													alt="Full Colorful Nails Billionaire herbal bubble pedicure menu">
+											</div>
+											<div class="menu-art-preview">
+												<div class="menu-contact-note">Current salon contact: <a href="tel:+12143499436">(214) 349-9436</a> &middot; 6780 Abrams Rd #101</div>
+												<img src="assets/images/new-menu/4.webp"
+													loading="lazy"
+													alt="Full Colorful Nails Nu Skin natural pedicure menu">
+											</div>
+											<div class="py-2 border-bottom">
+												<div class="row w-100 service-price-row">
+													<div class="col text-left color-price">Billionaire Herbal Bubble Pedicure</div>
+													<div class="col-auto color-price">$42</div>
 												</div>
-												<div class="py-2 border-bottom">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Acrylic Toe Set</div>
-														<div class="col-1 color-price pr-0 ">$45</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Acrylic set for toe nails.</div>
-													</div>
+												<div class="description">Choose from 16 herbal scents with bubble soak, scrub, mask, hot towel, hot rock, and massage.</div>
+											</div>
+											<div class="py-2">
+												<div class="row w-100 service-price-row">
+													<div class="col text-left color-price">Nu Skin Natural Pedicure</div>
+													<div class="col-auto color-price">$42</div>
 												</div>
-												<div class="py-2 border-bottom">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Big Toe Nail</div>
-														<div class="col-1 color-price pr-0 ">$15</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Acrylic service for two big toe
-															nails.</div>
-													</div>
-												</div>
-												<div class="py-2">
-													<div class="row w-100">
-														<div class="col-11 text-left color-price">Hot Mask / Paraffin
-															Wax</div>
-														<div class="col-1 color-price pr-0 ">$7</div>
-
-													</div>
-													<div class="row w-100">
-														<div class="col-12 description">Add hot mask or paraffin wax to
-															any service.</div>
-													</div>
-												</div>
+												<div class="description">Natural-product pedicure with mineral bath, exfoliation, leg gel, foot treatment, and body butter.</div>
 											</div>
 
 										</div>
@@ -978,11 +1249,11 @@
 										<div class="contact-info">
 											<div class="contact-icon">
 												<!-- <i class="fa fa-envelope"></i> -->
-												<i class="bi-envelope"></i>
+											<i class="bi-calendar-check"></i>
 											</div>
 											<div class="contact-text">
-												<h3>Email Us</h3>
-												<p><a href="mailto:email@gmail.com">email@gmail.com</a></p>
+												<h3>Appointments</h3>
+												<p>Appointments &amp; walk-ins welcome. Gift certificates available.</p>
 
 											</div>
 										</div>
@@ -998,8 +1269,7 @@
 												<ul class="list-style-none p-0">
 													<li>
 														<!-- or dataObj.info.salon.time_1 != null or dataObj.info.salon.time_1 != 'null' -->
-														<span>[Mon - Fri]: 10:00 AM - 7:00 PM</span> <br>
-														<span>[Saturday]: 9:00 AM - 7:00 PM</span> <br>
+														<span>[Mon - Sat]: 10:00 AM - 7:00 PM</span> <br>
 														<span>[Sunday]: 11:00 AM - 5:00 PM</span> <br>
 														<span></span> <br>
 													</li>
@@ -1012,7 +1282,7 @@
 																<span class="font-size-hour"></span>
 															</div>
 														</div>
-														<div class="row">
+																				<div class="row">
 															<div class="column-left pr-0 text-right">
 																<span class="font-size-hour"></span>
 															</div>
@@ -1061,7 +1331,7 @@
 					<div class="col-lg-8 col-md-8 col-12">
 						<div class="site-footer-wrap d-flex align-items-center align-self-center">
 							<p class="copyright-text left mb-0 w-100">Copyright &copy; 2024 <a
-									href="index"
+									href="#section_1"
 									class="salon-name">Colorful Nails</a></p>
 						</div>
 					</div>
@@ -1078,10 +1348,6 @@
 			</div>
 		</footer>
 
-		<!-- Popup -->
-
-		<!--//Popup  -->
-
 		<!-- JAVASCRIPT FILES -->
 		<script src="assets/js/jquery.min-962efd3f1f.js"></script>
 		<script src="assets/js/bootstrap.min-81fe2adebe.js"></script>
@@ -1090,6 +1356,20 @@
 		<script src="assets/js/magnific-popup-options-575d840edb.js"></script>
 		<script src="assets/js/click-scroll-3102f39a88.js"></script>
 		<script src="assets/js/custom-43ffd54ca8.js"></script>
+		<script type="module">
+			import PhotoSwipeLightbox from './assets/vendor/photoswipe/photoswipe-lightbox.esm.js';
+
+			const menuLightbox = new PhotoSwipeLightbox({
+				gallery: '.menu-grid',
+				children: 'a.menu-preview',
+				pswpModule: () => import('./assets/vendor/photoswipe/photoswipe.esm.js'),
+				wheelToZoom: true,
+				bgOpacity: 0.92,
+				showHideAnimationType: 'zoom'
+			});
+
+			menuLightbox.init();
+		</script>
 
 		<script type="text/javascript">
 
@@ -1127,45 +1407,6 @@
 		 $('.carousel').carousel({
 			   interval: 2000,  
 			 });  */
-	</script>
-
-		<script type="text/javascript">
-		//slider popup
-		var slideActive = 1;
-		showPopup(slideActive);
-
-		function plusDivs(n) {
-			showPopup(slideActive += n);
-		}
-
-		function showPopup(n) {
-			var i;
-			var x = document.getElementsByClassName("slidePopup");
-			if (n > x.length) { slideActive = 1 }
-			if (n < 1) { slideActive = x.length }
-			for (i = 0; i < x.length; i++) {
-				x[i].style.display = "none";
-			}
-			x[slideActive - 1].style.display = "block";
-		}
-	</script>
-
-		<script type="text/javascript">
-		//slider auto change//
-		var slideActive = 0;
-		carousel();
-
-		function carousel() {
-			var i;
-			var x = document.getElementsByClassName("slidePopup");
-			for (i = 0; i < x.length; i++) {
-				x[i].style.display = "none";
-			}
-			slideActive++;
-			if (slideActive > x.length) { slideActive = 1 }
-			x[slideActive - 1].style.display = "block";
-			setTimeout(carousel, 3000); // Change image every 3 seconds
-		}
 	</script>
 
 	</body>
