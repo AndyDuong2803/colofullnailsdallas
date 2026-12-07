@@ -984,6 +984,19 @@ strong {
   /* text-align: left; */
 }
 
+.site-footer .copyright-text a.footer-credit-link,
+.site-footer .copyright-text a.footer-credit-link:hover,
+.site-footer .copyright-text a.footer-credit-link:focus {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-footer .copyright-text a.footer-credit-link:hover,
+.site-footer .copyright-text a.footer-credit-link:focus {
+  text-decoration: underline;
+}
+
 
 /*---------------------------------------
   SOCIAL ICON               
